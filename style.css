@@ -1,0 +1,52 @@
+#main_div {
+  border: solid 2px red;
+  height: fit-content;
+  padding: 5px;
+}
+#div1 {
+  border: 2px solid green;
+  height: fit-content;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  padding: 10px;
+  text-align: right;
+  background-image: url("https://imgs.search.brave.com/5AUJDvY6gSrytltVWTvw1mvDNcfzc-7xXLTwzV4l1HI/rs:fit:500:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9kYXJrLWJsdWUt/bmF2eS1jb2xvci1z/Y2hlbWUtcGhvdG8t/YmFja2dyb3VuZC1w/aWN0dXJlLWRheS1i/YWNrZ3JvdW5kXzEz/NjU1OC00MDI2Lmpw/Zz9zaXplPTYyNiZl/eHQ9anBn");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#div2 {
+  border: solid 2px blue;
+  height: 500px;
+  margin-top: 5px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  background-image: url("https://imgs.search.brave.com/NXwM81tjOb0_uSBtnZqcx4TuduyEPKPB7c2pPKO9KKM/rs:fit:500:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5jbm4uY29tL2Fw/aS92MS9pbWFnZXMv/c3RlbGxhci9wcm9k/LzE2MDkzMDIxMzE0/Ny1rYXNobWlyLXNv/bGRpZXIuanBnP3E9/eF8wLHlfMTUwLGhf/MTY4OCx3XzMwMDAs/Y19jcm9wL3dfODUw");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#div3 {
+  border: solid 2px black;
+  height: 50px;
+  margin-top: 7px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.header_btn {
+  text-decoration: none;
+  display: inline-block;
+  background-color: white;
+  margin: 5px;
+  margin-left: 20px;
+  padding: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 5px;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+    rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#tytle {
+  margin-top: 100px;
+  margin-left: 50px;
+}
+.contact_icon {
+  height: 40px;
+  border-radius: 50px;
+  margin-left: 10px;
+}
